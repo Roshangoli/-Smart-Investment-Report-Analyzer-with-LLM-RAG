@@ -6,9 +6,10 @@ python-dotenv==1.0.0
 streamlit==1.26.0
 pandas==2.0.3
 python-docx==0.8.11
-pyPDF2==3.0.1
-faiss-cpu==1.7.4
+pypdf==4.0.1
+faiss-cpu==1.8.0
 tiktoken==0.4.0
 matplotlib==3.7.2
 plotly==5.16.1
 fpdf==1.7.2
+docx2txt==0.8

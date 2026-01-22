@@ -17,7 +17,7 @@ def create_pdf_from_text(input_file, output_file):
             return False
         
         # Read the text file
-        with open(input_file, 'r') as f:
+        with open(input_file, 'r', encoding='utf-8') as f:
             content = f.readlines()
         
         # Create PDF
